@@ -8,7 +8,7 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   
-  <title>news</title>
+  <title>News</title>
   
 
   
@@ -91,7 +91,7 @@
   </ul>
 
   
-  <button class="navbar-toggler" type="button" data-toggle="collapse"
+  <button class="navbar-toggler" type="button" id="mobileToggle" data-toggle="collapse"
           data-target="#mainNav" aria-controls="mainNav"
           aria-expanded="false" aria-label="Toggle navigation">
     <i class="icon-menu"></i>
@@ -184,6 +184,20 @@
 
 </div>
     </div>
+    
+    <!-- 新增：手机端专用独立菜单（不影响电脑端） -->
+    <div id="mobileMenu" class="mobile-menu-overlay">
+      <div class="mobile-menu-content">
+        <ul class="mobile-nav">
+          <li><a href="/">HOME</a></li>
+          <li><a href="./about.html">ABOUT US</a></li>
+          <li><a href="./services.html">SERVICES</a></li>
+          <li><a href="./quote.html">QUOTE</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="https://www.freightsteve.com/zh">中文</a></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </div>
     <div class="main-outer">
@@ -202,7 +216,7 @@
                         
                             
   <section id="news">
-<h1>news</h1>
+<h1>News</h1>
 <p>For customers . they are requiring different kinds of service and expecting reliable in our team and service as well as efficiency in the day to day handling of their shipments.</p>
 <div class="toctree-wrapper compound" id="news-docs">
 <ul>
@@ -326,6 +340,21 @@ document.addEventListener('DOMContentLoaded', function () {
           &#169; Copyright 2019 | FreightSteve - A Brand of Ganglan Freight.
       </div>
   </div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var toggleBtn = document.getElementById('mobileToggle');
+  var mobileMenu = document.getElementById('mobileMenu');
+
+  if (toggleBtn && mobileMenu) {
+    toggleBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation(); // 防止事件冒泡
+      mobileMenu.classList.toggle('show');
+    });
+  }
+});
+</script>
 
 </body>
 </html>

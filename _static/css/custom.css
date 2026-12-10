@@ -6095,63 +6095,78 @@ video {
 
 
 /* ============================================================
-   手机端导航极致精简：隐藏头部冗余内容，只留汉堡按钮
+   手机端（<768px）导航重置与弹窗样式
    ============================================================ */
-@media (max-width: 991.98px) {
-  
-  /* 1. 隐藏顶部原来那一整块包含 Logo、English|中文、菜单的容器 */
-  /* 注意：根据你的HTML结构，原来的导航包含在 .breadcrumbs-outer 里 */
+@media (max-width: 767.98px) {
+  /* 1. 隐藏掉原来那个乱糟糟的原生菜单 */
+  .navbar-menu .navigation {
+    display: none !important;
+  }
+
+  /* 2. 把原来的大蓝块压扁，变成一条顶部细条 */
   .breadcrumbs-outer {
-    background: transparent !important; /* 去掉背景色，避免遮挡 */
-    height: 60px; /* 给头部留一点固定的高度 */
+    height: 60px;
+    background: #1c3fe8; /* 你的品牌蓝 */
     position: relative;
   }
 
-  /* 2. 隐藏 .breadcrumbs 列表（就是包含 Logo 和白色横线的那个区块） */
-  .breadcrumbs-outer .breadcrumbs {
-    display: none !important;
-  }
-
-  /* 3. 把整个菜单容器隐藏（防止它展开时乱掉） */
-  .breadcrumbs-outer .navbar-menu {
-    display: none !important; /* 如果彻底不要弹出菜单用这个 */
-  }
-  
-  /* 如果你还想要菜单能弹出来（但不要上面的 logo 等），用下面这段替换第 3 步：
-  .breadcrumbs-outer .navbar-menu {
-    margin-top: 0;
-    padding: 0;
-  }
-  .breadcrumbs-outer .navigation {
-    display: block;
-    position: absolute;
-    top: 0;
-    right: 0;
-    width: 100%;
-  }
-  */
-
-  /* 4. 单独把三条横线按钮“抠”出来，放在右上角 */
+  /* 3. 定位三条横线按钮 */
   .navbar-toggler {
     display: block !important;
     position: absolute;
-    top: 10px;
+    top: 12px;
     right: 15px;
-    background: transparent !important;
-    border: none !important;
-    color: #000 !important; /* 如果你的背景是白色，用黑色；如果是蓝色头部，改成 #fff */
+    color: #000; /* 如果需要白色横线改为 #fff */
     font-size: 1.8rem;
-    padding: 5px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
     z-index: 9999;
   }
-  
-  /* 5. 顺手把原来的那些 English | 中文 隐藏掉，如果不需要的话 */
-  .container_header .container2 {
-    display: none !important;
+
+  /* 4. 独立移动菜单的基础样式（默认隐藏） */
+  .mobile-menu-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: rgba(28, 63, 232, 0.98); /* 蓝色背景 */
+    z-index: 9998; /* 层级略低于按钮，方便点右上角关闭 */
+    padding-top: 60px;
   }
 
-  /* 6. 修复 Important 块与顶部重叠的问题 */
-  .main-outer {
-    padding-top: 20px; /* 确保内容不要紧挨着屏幕边缘 */
+  /* 展开状态 */
+  .mobile-menu-overlay.show {
+    display: block;
+  }
+
+  /* 5. 菜单内部文字排版 */
+  .mobile-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: center;
+  }
+  .mobile-nav li {
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .mobile-nav a {
+    display: block;
+    padding: 18px 15px;
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: 500;
+  }
+  .mobile-nav a:hover {
+    background: rgba(0,0,0,0.1);
+  }
+}
+
+@media (min-width: 768px) {
+  .mobile-menu-overlay {
+    display: none !important;
   }
 }

@@ -97,7 +97,7 @@
   </ul>
 
   
-  <button class="navbar-toggler" type="button" data-toggle="collapse"
+  <button class="navbar-toggler" type="button" id="mobileToggle" data-toggle="collapse"
           data-target="#mainNav" aria-controls="mainNav"
           aria-expanded="false" aria-label="Toggle navigation">
     <i class="icon-menu"></i>
@@ -189,6 +189,20 @@
   </div>
 
 </div>
+    </div>
+    
+    <!-- 新增：手机端专用独立菜单（不影响电脑端） -->
+    <div id="mobileMenu" class="mobile-menu-overlay">
+      <div class="mobile-menu-content">
+        <ul class="mobile-nav">
+          <li><a href="/">HOME</a></li>
+          <li><a href="./about.html">ABOUT US</a></li>
+          <li><a href="./services.html">SERVICES</a></li>
+          <li><a href="./quote.html">QUOTE</a></li>
+          <li><a href="./contact.html">CONTACT</a></li>
+          <li><a href="https://www.freightsteve.com/zh">中文</a></li>
+        </ul>
+      </div>
     </div>
   </div>
 </div>
@@ -364,6 +378,21 @@ document.addEventListener('DOMContentLoaded', function () {
           &#169; Copyright 2019 | FreightSteve - A Brand of Ganglan Freight.
       </div>
   </div>
+
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  var toggleBtn = document.getElementById('mobileToggle');
+  var mobileMenu = document.getElementById('mobileMenu');
+
+  if (toggleBtn && mobileMenu) {
+    toggleBtn.addEventListener('click', function(e) {
+      e.preventDefault();
+      e.stopPropagation(); // 防止事件冒泡
+      mobileMenu.classList.toggle('show');
+    });
+  }
+});
+</script>
 
 </body>
 </html>
