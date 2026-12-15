@@ -1,0 +1,15 @@
+User-agent: *
+
+Sitemap: https://www.freightsteve.com/sitemap.xml
+
+Disallow: /_images/
+Disallow: /_static/
+Disallow: /search.html
+
+# Other
+Disallow: /wp-admin/
+Disallow: /blog/wp-content/uploads/
+Disallow: /blog/wp-content/uploads/
+
+# allow rules
+Allow: /
