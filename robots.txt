@@ -1,6 +1,7 @@
 User-agent: *
 
 Sitemap: https://www.freightsteve.com/sitemap.xml
+Sitemap: https://www.freightsteve.com/sitemap_zh.xml
 
 Disallow: /_images/
 Disallow: /_static/
