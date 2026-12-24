@@ -6,6 +6,8 @@ Sitemap: https://www.freightsteve.com/sitemap_zh.xml
 Disallow: /_images/
 Disallow: /_static/
 Disallow: /search.html
+Disallow: /genindex.html
+
 
 # Other
 Disallow: /wp-admin/
