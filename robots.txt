@@ -9,6 +9,14 @@ Disallow: /_images/
 Disallow: /_static/
 Disallow: /search.html
 Disallow: /genindex.html
+Disallow: /link-bottom.html
+Disallow: /link-up.html
+Disallow: /zh/_images/
+Disallow: /zh/_static/
+Disallow: /zh/search.html
+Disallow: /zh/genindex.html
+Disallow: /zh/link-bottom.html
+Disallow: /zh/link-up.html
 
 
 # Other
