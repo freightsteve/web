@@ -1,0 +1,709 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="./">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="author" title="About these documents" href="about.html"><link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html">
+
+    <!-- Generated with Sphinx 9.0.4 and Furo 2025.12.19 -->
+        <title>Container Specifications</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=497bed24" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+<div class="fs-header">
+  <div class="container_header">
+    <div class="container1">
+      <a class="site-title" href="tel:+86-21-3809-6438"><i class="ic-phone"></i> +86-21-3809-6438</a>
+      <a class="site-title" href="mailto:info@freightsteve.com"><i class="ic-email"></i>&nbsp;info@freightsteve.com</a>
+    </div>
+   
+  </div>
+
+  <div class="fs-navbar">
+    <div class="container navbar-menu">
+      <a class="navbar-brand" href="index.html">
+        <img src="_static/freightsteve_logo.png" alt="logistics company">
+        <img src="_static/deliver.png" alt="logistics company">
+      </a>
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">首页</a></li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="shipping/index.html">运输服务</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="shipping/china-to-usa.html">中国到美国运输</a></li>
+            <li><a class="dropdown-item" href="shipping/china-to-usa-customs.html">中国到美国清关</a></li>
+            <li><a class="dropdown-item" href="shipping/china-to-canada.html">中国到加拿大运输</a></li>
+            <li><a class="dropdown-item" href="shipping/china-to-europe.html">中国到欧洲运输</a></li>
+            <li><a class="dropdown-item" href="shipping/southeast-asia-to-usa.html">东南亚到美国运输</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="services/index.html">服务范围</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="services/ocean-freight.html">海运</a></li>
+            <li><a class="dropdown-item" href="services/air-freight.html">空运</a></li>
+            <li><a class="dropdown-item" href="services/rail-freight.html">铁运</a></li>
+            <li><a class="dropdown-item" href="services/warehousing.html">仓储配送</a></li>
+            <li><a class="dropdown-item" href="services/inland-services.html">内陆运输</a></li>
+            <li><a class="dropdown-item" href="services/projects-logistics.html">项目物流</a></li>
+            <li><a class="dropdown-item" href="services/customs-clearance.html">拖车报关</a></li>
+            <li><a class="dropdown-item" href="services/supply-chain-management.html">供应链管理</a></li>
+          </ul>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="quote.html">获取报价</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="guides/index.html">运输指南 </a></li>
+            <li><a class="dropdown-item" href="news/index.html">新闻与运价</a></li>
+            <li><a class="dropdown-item" href="ports-and-routes.html">港口与航线</a></li>
+            <li><a class="dropdown-item" href="#">集装箱规格</a></li>
+            <li><a class="dropdown-item" href="seaport-code.html">港口代码</a></li>
+            <li><a class="dropdown-item" href="incoterms2020.html">贸易术语</a></li>
+            <li><a class="dropdown-item" href="faq.html">常见问题</a></li>
+          </ul>
+        </li>
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="about.html">关于我们</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="about.html">公司简介</a></li>
+            <li><a class="dropdown-item" href="our-culture.html">企业文化</a></li>
+            <li><a class="dropdown-item" href="event.html">活动</a></li>
+            <li><a class="dropdown-item" href="message.html">总经理致辞</a></li>
+            <li><a class="dropdown-item" href="certifications.html">资质认证</a></li>
+            <li><a class="dropdown-item" href="partners.html">合作伙伴</a></li>
+            <li><a class="dropdown-item" href="career.html">招贤纳士</a></li>
+            <li><a class="dropdown-item" href="contact.html">联系我们</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="javascript:void(0)">语言</a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="index.html">English</a></li>
+                <li><a class="dropdown-item" href="zh/index.html">中文</a></li>
+            </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="index.html"><div class="brand">FreightSteve</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="index.html">
+  
+  <span class="sidebar-brand-text">FreightSteve</span>
+  
+</a><form class="sidebar-search-container" method="get" action="search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <ul>
+<li class="toctree-l1"><a class="reference internal" href="about.html">关于我们</a></li>
+<li class="toctree-l1"><a class="reference internal" href="quote.html">咨询报价</a></li>
+<li class="toctree-l1"><a class="reference internal" href="contact.html">联系我们</a></li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          
+
+<div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="id1">
+<h1>集装箱规格</h1>
+<section id="general-purpose-container">
+<h2>GENERAL PURPOSE CONTAINER</h2>
+<section id="steel-cargo-container-8-6-high">
+<h3>20’ Steel Cargo Container / 8’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Inside</span> <span class="n">Dimensions</span> <span class="p">(</span><span class="n">L</span> <span class="n">x</span> <span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">5</span><span class="p">,</span><span class="mi">900</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">352</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">393</span> <span class="n">mm</span>
+<span class="mi">19</span><span class="s1">' 4¼" * 7'</span> <span class="mi">85</span><span class="o">/</span><span class="mi">8</span><span class="s2">" * 7' 10¼"</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">32</span><span class="p">,</span><span class="mi">500</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">71</span><span class="p">,</span><span class="mi">650</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span><span class="mi">300</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">5</span><span class="p">,</span><span class="mi">071</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">30</span><span class="p">,</span><span class="mi">200</span><span class="n">kg</span> <span class="o">/</span> <span class="mi">66</span><span class="p">,</span><span class="mi">579</span> <span class="n">lbs</span>
+<span class="n">Capacity</span><span class="p">:</span> <span class="mf">33.20</span> <span class="n">m3</span> <span class="o">/</span> <span class="mi">1</span><span class="p">,</span><span class="mi">172</span> <span class="n">ft3</span>
+</pre></div>
+</div>
+</section>
+<section id="id2">
+<h3>40’ Steel Cargo Container / 8’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Inside</span> <span class="n">Dimensions</span> <span class="p">(</span><span class="n">L</span> <span class="n">x</span> <span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">12</span><span class="p">,</span><span class="mi">032</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">352</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">395</span> <span class="n">mm</span>
+<span class="mi">39</span><span class="s1">' 5 5/8" * 7'</span> <span class="mi">8</span> <span class="mi">5</span><span class="o">/</span><span class="mi">8</span><span class="s2">" * 7' 10¼"</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">32</span><span class="p">,</span><span class="mi">500</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">63</span><span class="p">,</span><span class="mi">493</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span><span class="mi">300</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">8</span><span class="p">,</span><span class="mi">157</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">28</span><span class="p">,</span><span class="mi">800</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">63</span><span class="p">,</span><span class="mi">493</span> <span class="n">lbs</span>
+<span class="n">Capacity</span><span class="p">:</span> <span class="mf">67.7</span> <span class="n">m3</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span><span class="mi">391</span> <span class="n">ft3</span>
+</pre></div>
+</div>
+</section>
+<section id="high-cube-cargo-container-9-6-high">
+<h3>40’ High Cube Cargo Container / 9’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Inside</span> <span class="n">Dimensions</span> <span class="p">(</span><span class="n">L</span> <span class="n">x</span> <span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">12</span><span class="p">,</span><span class="mi">032</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">342</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">700</span> <span class="n">mm</span>
+<span class="mi">39</span><span class="s1">' 55/8" * 7'</span> <span class="mi">85</span><span class="o">/</span><span class="mi">8</span><span class="s2">" * 7' 10¼"</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">32</span><span class="p">,</span><span class="mi">500</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">71</span><span class="p">,</span><span class="mi">650</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span><span class="mi">850</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">8</span><span class="p">,</span><span class="mi">488</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">28</span><span class="p">,</span><span class="mi">650</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">63</span><span class="p">,</span><span class="mi">162</span> <span class="n">lbs</span>
+<span class="n">Capacity</span><span class="p">:</span> <span class="mf">76.3</span> <span class="n">m3</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span><span class="mi">695</span> <span class="n">ft3</span>
+</pre></div>
+</div>
+</section>
+<section id="id3">
+<h3>45’ High Cube Cargo Container / 9’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Inside</span> <span class="n">Dimensions</span> <span class="p">(</span><span class="n">L</span> <span class="n">x</span> <span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">13</span><span class="p">,</span><span class="mi">556</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">352</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">700</span> <span class="n">mm</span>
+<span class="mi">44</span><span class="s1">' 55/8" * 7'</span> <span class="mi">85</span><span class="o">/</span><span class="mi">8</span><span class="s2">" * 8' 10¼"</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">32</span><span class="p">,</span><span class="mi">500</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">71</span><span class="p">,</span><span class="mi">650</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">4</span><span class="p">,</span><span class="mi">700</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">10</span><span class="p">,</span><span class="mi">362</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">27</span><span class="p">,</span><span class="mi">800</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">61</span><span class="p">,</span><span class="mi">288</span> <span class="n">lbs</span>
+<span class="n">Capacity</span><span class="p">:</span> <span class="mf">86.0</span> <span class="n">m3</span> <span class="o">/</span> <span class="mi">3</span><span class="p">,</span><span class="mi">037</span> <span class="n">ft3</span>
+</pre></div>
+</div>
+<section id="hardtop-container">
+<h4>HARDTOP CONTAINER</h4>
+</section>
+</section>
+<section id="hardtop-cargo-container-8-6-high">
+<h3>20’ Hardtop Cargo Container / 8’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Inside Dimensions (L x W x H): 5,895 x 2,350 x 2,384 (Middle) / 2,309 (Side) mm
+19' 41/8" * 7' 8½" * 7' 97/8" (Middle) / 7' 67/8" (Side)
+Max. Gross Weight: 32,500 kg / 71,650 lbs
+Tare Weight: 2,850 kg / 6,283 lbs
+Max. Payload Weight: 29,650 kg / 65,367 lbs
+Capacity: 32.10 m3 / 1,134 ft3
+</pre></div>
+</div>
+</section>
+<section id="id4">
+<h3>40’ Hardtop Cargo Container / 8’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Inside</span> <span class="n">Dimensions</span> <span class="p">(</span><span class="n">L</span> <span class="n">x</span> <span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">12</span><span class="p">,</span><span class="mi">020</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">342</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">388</span> <span class="p">(</span><span class="n">Middle</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span><span class="mi">313</span> <span class="p">(</span><span class="n">Side</span><span class="p">)</span> <span class="n">mm</span>
+<span class="mi">139</span><span class="s1">' 5¼” * 7'</span> <span class="mi">81</span><span class="o">/</span><span class="mi">8</span><span class="s2">" "</span> <span class="o">*</span> <span class="mi">7</span><span class="s1">' 10" (Middle) / 7'</span> <span class="mi">7</span><span class="s2">" (Side)</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">30</span><span class="p">,</span><span class="mi">480</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">67</span><span class="p">,</span><span class="mi">197</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">4</span><span class="p">,</span><span class="mi">700</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">10</span><span class="p">,</span><span class="mi">362</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">25</span><span class="p">,</span><span class="mi">780</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">56</span><span class="p">,</span><span class="mi">835</span> <span class="n">lbs</span>
+<span class="n">Capacity</span><span class="p">:</span> <span class="mf">67.20</span> <span class="n">m3</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span><span class="mi">373</span> <span class="n">ft3</span>
+</pre></div>
+</div>
+</section>
+<section id="hc-hardtop-cargo-container-9-6-high">
+<h3>40’ HC Hardtop Cargo Container / 9’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Inside</span> <span class="n">Dimensions</span> <span class="p">(</span><span class="n">L</span> <span class="n">x</span> <span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">12</span><span class="p">,</span><span class="mi">032</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">352</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">695</span> <span class="p">(</span><span class="n">Middle</span><span class="p">)</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span><span class="mi">620</span> <span class="p">(</span><span class="n">Side</span><span class="p">)</span> <span class="n">mm</span>
+<span class="mi">39</span><span class="s1">' 55/8" * 7'</span> <span class="mi">85</span><span class="o">/</span><span class="mi">8</span><span class="s2">" * 7' 10"</span> <span class="p">(</span><span class="n">Middle</span><span class="p">)</span> <span class="o">/</span> <span class="mi">7</span><span class="s1">' 7" (Side)</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">32</span><span class="p">,</span><span class="mi">500</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">71</span><span class="p">,</span><span class="mi">650</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span><span class="mi">200</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">11</span><span class="p">,</span><span class="mi">464</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">27</span><span class="p">,</span><span class="mi">300</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span><span class="mi">186</span> <span class="n">lbs</span>
+<span class="n">Capacity</span><span class="p">:</span> <span class="mf">76.3</span> <span class="n">m3</span> <span class="o">/</span> <span class="mi">2</span><span class="p">,</span><span class="mi">695</span> <span class="n">ft3</span>
+</pre></div>
+</div>
+<section id="open-top-container">
+<h4>OPEN TOP CONTAINER</h4>
+</section>
+</section>
+<section id="open-top-container-8-6-high">
+<h3>20’ Open top Container / 8’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Inside Dimensions (L x W x H): 5,895 x 2,350 x 2,380 (Middle) / 2,340 (Side) mm
+19' 41/8" * 7' 8½" * 7' 95/8" (Middle) / 7' 81/8" (Side)
+Max. Gross Weight: 32,500 kg / 71,650 lbs
+Tare Weight: 2,450 kg / 5,402 lbs
+Max. Payload Weight: 30,050 kg / 66,248 lbs
+Capacity: 32.5 m3 / 1,148 ft3
+</pre></div>
+</div>
+</section>
+<section id="id5">
+<h3>40’ Open top Container / 8’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Inside Dimensions (L x W x H): 12,030 x 2,350 x 2,377 (Middle) / 2,347 (Side) mm
+19' 41/8" * 7' 8½" * 7' 95/8" (Middle) / 7' 81/8" (Side)
+Max. Gross Weight: 30,480 kg / 67,196 lbs
+Tare Weight: 3,850 kg / 8,488 lbs
+Max. Payload Weight: 26,630 kg / 58,708 lbs
+Capacity: 66.4 m3 / 2,345 ft3
+</pre></div>
+</div>
+</section>
+<section id="hc-open-top-container-9-6-high">
+<h3>40’ HC Open top Container / 9’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Inside Dimensions (L x W x H): 12,029 x 2,352 x 2,683 (Middle) / 2,649 (Side) mm
+39' 5½" * 7' 8½" * 7' 95/8" (Middle) / 7' 7¼" (Side)
+Max. Gross Weight: 32,500 kg / 71,650 lbs
+Tare Weight: 4,250 kg / 9,370 lbs
+Max. Payload Weight: 28,250kg / 62,280 lbs
+Capacity: 74.9 m3 / 2,645 ft3
+</pre></div>
+</div>
+<section id="flatrack">
+<h4>FLATRACK</h4>
+</section>
+</section>
+<section id="flat-rack-8-6-high">
+<h3>20’ Flat rack / 8’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Length</span> <span class="n">between</span> <span class="n">corner</span> <span class="n">posts</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span><span class="mi">612</span><span class="n">mm</span> <span class="o">/</span> <span class="mi">18</span><span class="s1">' 4 7/8" ft</span>
+<span class="n">Width</span> <span class="n">between</span> <span class="n">corner</span> <span class="n">posts</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span><span class="mi">227</span><span class="n">mm</span> <span class="o">/</span> <span class="mi">7</span><span class="s1">' 3 5/8" ft</span>
+<span class="n">Width</span> <span class="n">over</span> <span class="n">floor</span><span class="o">/</span><span class="n">bottom</span> <span class="n">side</span> <span class="n">rails</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span><span class="mi">210</span> <span class="n">mm</span> <span class="o">/</span> <span class="mi">7</span><span class="s1">' 3" ft</span>
+<span class="n">Height</span> <span class="n">floor</span> <span class="n">to</span> <span class="n">top</span> <span class="n">face</span> <span class="p">(</span><span class="n">inside</span> <span class="n">height</span><span class="p">):</span> <span class="mi">2</span><span class="p">,</span><span class="mi">219</span><span class="n">mm</span> <span class="o">/</span> <span class="mi">7</span><span class="s1">' 3 3/8" ft</span>
+<span class="n">Height</span> <span class="n">of</span> <span class="n">bottom</span><span class="p">:</span> <span class="mi">370</span><span class="n">mm</span> <span class="o">/</span> <span class="mi">1</span><span class="s1">' 2 ½" ft</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">34</span><span class="p">,</span><span class="mi">000</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">74</span><span class="p">,</span><span class="mi">957</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span><span class="mi">740</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">6</span><span class="p">,</span><span class="mi">041</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">31</span><span class="p">,</span><span class="mi">260</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">68</span><span class="p">,</span><span class="mi">916</span> <span class="n">lbs</span>
+</pre></div>
+</div>
+</section>
+<section id="flat-rack-9-6-high">
+<h3>40’ Flat rack / 9’ 6” high</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Length</span> <span class="n">between</span> <span class="n">corner</span> <span class="n">posts</span><span class="p">:</span> <span class="mi">11</span><span class="p">,</span><span class="mi">652</span><span class="n">mm</span> <span class="o">/</span> <span class="mi">38</span><span class="s1">' 2 3/4" ft</span>
+<span class="n">Width</span> <span class="n">between</span> <span class="n">corner</span> <span class="n">posts</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span><span class="mi">224</span><span class="n">mm</span> <span class="o">/</span> <span class="mi">7</span><span class="s1">' 3 1/2" ft</span>
+<span class="n">Width</span> <span class="n">over</span> <span class="n">floor</span><span class="o">/</span><span class="n">bottom</span> <span class="n">side</span> <span class="n">rails</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span><span class="mi">368</span> <span class="n">mm</span> <span class="o">/</span> <span class="mi">7</span><span class="s1">' 9 ¼" ft</span>
+<span class="n">Height</span> <span class="n">floor</span> <span class="n">to</span> <span class="n">top</span> <span class="n">face</span> <span class="p">(</span><span class="n">inside</span> <span class="n">height</span><span class="p">):</span> <span class="mi">2</span><span class="p">,</span><span class="mi">248</span><span class="n">mm</span> <span class="o">/</span> <span class="mi">7</span><span class="s1">' 4 1/2" ft</span>
+<span class="n">Height</span> <span class="n">of</span> <span class="n">bottom</span><span class="p">:</span> <span class="mi">648</span><span class="n">mm</span> <span class="o">/</span> <span class="mi">2</span><span class="s1">' 1½" ft</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">50</span><span class="p">,</span><span class="mi">000</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">110</span><span class="p">,</span><span class="mi">230</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">5</span><span class="p">,</span><span class="mi">950</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">13</span><span class="p">,</span><span class="mi">117</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">44</span><span class="p">,</span><span class="mi">050</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">97</span><span class="p">,</span><span class="mi">113</span> <span class="n">lbs</span>
+</pre></div>
+</div>
+<section id="platform-collapsed-flatrack">
+<h4>PLATFORM (COLLAPSED FLATRACK)</h4>
+</section>
+</section>
+<section id="flat-platform-with-flush-folding-end-walls-and-softwood-floor">
+<h3>20’ Flat/Platform with flush folding end walls and softwood floor</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Inside</span> <span class="n">Dimensions</span> <span class="p">(</span><span class="n">L</span> <span class="n">x</span> <span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">6</span><span class="p">,</span><span class="mi">058</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">438</span> <span class="n">x</span> <span class="mi">370</span> <span class="n">mm</span>
+<span class="mi">20</span><span class="s1">' * 8'</span><span class="o">*</span> <span class="mi">1</span><span class="s1">' 2½" ft</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">34</span><span class="p">,</span><span class="mi">000</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">74</span><span class="p">,</span><span class="mi">957</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span><span class="mi">740</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">6</span><span class="p">,</span><span class="mi">041</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">31</span><span class="p">,</span><span class="mi">260</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">68</span><span class="p">,</span><span class="mi">916</span> <span class="n">lbs</span>
+</pre></div>
+</div>
+</section>
+<section id="id6">
+<h3>40’ Flat/Platform with flush folding end walls and softwood floor</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Inside Dimensions (L x W x H): 12,192 x 2,245 x 648 mm
+40’ * 7' 43/8" * 1' 2½" ft
+Max. Gross Weight: 50,000 kg / 110,230 lbs
+Tare Weight: 5,950 kg / 13,117 lbs
+Max. Payload Weight: 44,050 kg / 97,113 lbs
+</pre></div>
+</div>
+<section id="refrigerated-container">
+<h4>REFRIGERATED CONTAINER</h4>
+</section>
+</section>
+<section id="id7">
+<h3>20’ Refrigerated Container</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Inside</span> <span class="n">Dimensions</span> <span class="p">(</span><span class="n">L</span> <span class="n">x</span> <span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">5</span><span class="p">,</span><span class="mi">450</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">284</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">267</span> <span class="n">mm</span>
+<span class="mi">17</span><span class="s1">' 10½" * 7'</span> <span class="mi">57</span><span class="o">/</span><span class="mi">8</span><span class="s2">" * 7' 5¼"</span> <span class="n">ft</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">stow</span> <span class="n">height</span> <span class="p">(</span><span class="n">to</span> <span class="n">load</span> <span class="n">line</span><span class="p">):</span><span class="mi">2</span><span class="p">,</span><span class="mi">184</span> <span class="o">/</span> <span class="mi">7</span><span class="s1">' 2" ft</span>
+<span class="n">Door</span> <span class="n">openings</span> <span class="p">(</span><span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">2</span><span class="p">,</span><span class="mi">290</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">264</span> <span class="n">mm</span>
+<span class="mi">7</span><span class="s1">' 61/8" * 7'</span> <span class="mi">51</span><span class="o">/</span><span class="mi">8</span><span class="s2">"</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">30</span><span class="p">,</span><span class="mi">480</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">67</span><span class="p">,</span><span class="mi">196</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">2</span><span class="p">,</span><span class="mi">905</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">6</span><span class="p">,</span><span class="mi">404</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">27</span><span class="p">,</span><span class="mi">575</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span><span class="mi">792</span> <span class="n">lbs</span>
+<span class="n">Capacity</span><span class="p">:</span> <span class="mf">28.2</span> <span class="n">m3</span> <span class="o">/</span> <span class="mi">996</span> <span class="n">ft3</span>
+</pre></div>
+</div>
+</section>
+<section id="refrigerated-container-non-foodstuff">
+<h3>20’ Refrigerated Container Non-Foodstuff</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">Inside</span> <span class="n">Dimensions</span> <span class="p">(</span><span class="n">L</span> <span class="n">x</span> <span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">5</span><span class="p">,</span><span class="mi">535</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">316</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">331</span> <span class="n">mm</span>
+<span class="mi">18</span><span class="s1">' 11/7" * 7'</span> <span class="mi">71</span><span class="o">/</span><span class="mi">8</span><span class="s2">" * 7' 71/8"</span> <span class="n">ft</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">stow</span> <span class="n">height</span> <span class="p">(</span><span class="n">to</span> <span class="n">load</span> <span class="n">line</span><span class="p">):</span><span class="mi">2</span><span class="p">,</span><span class="mi">211</span> <span class="o">/</span> <span class="mi">7</span><span class="s1">' 3" ft</span>
+<span class="n">Door</span> <span class="n">openings</span> <span class="p">(</span><span class="n">W</span> <span class="n">x</span> <span class="n">H</span><span class="p">):</span> <span class="mi">2</span><span class="p">,</span><span class="mi">316</span> <span class="n">x</span> <span class="mi">2</span><span class="p">,</span><span class="mi">290</span> <span class="n">mm</span>
+<span class="mi">7</span><span class="s1">' 71/8" * 7'</span> <span class="mi">6</span> <span class="mi">1</span><span class="o">/</span><span class="mi">8</span><span class="s2">"</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Gross</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">30</span><span class="p">,</span><span class="mi">480</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">67</span><span class="p">,</span><span class="mi">196</span> <span class="n">lbs</span>
+<span class="n">Tare</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">3</span><span class="p">,</span><span class="mi">030</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">6</span><span class="p">,</span><span class="mi">680</span> <span class="n">lbs</span>
+<span class="n">Max</span><span class="o">.</span> <span class="n">Payload</span> <span class="n">Weight</span><span class="p">:</span> <span class="mi">27</span><span class="p">,</span><span class="mi">580</span> <span class="n">kg</span> <span class="o">/</span> <span class="mi">60</span><span class="p">,</span><span class="mi">803</span> <span class="n">lbs</span>
+<span class="n">Capacity</span><span class="p">:</span> <span class="mf">28.7</span> <span class="n">m3</span> <span class="o">/</span> <span class="mi">1</span><span class="p">,</span><span class="mi">014</span> <span class="n">ft3</span>
+</pre></div>
+</div>
+</section>
+<section id="id8">
+<h3>40’ Refrigerated Container</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Inside Dimensions (L x W x H): 11,578 x 2,280 x 2,525 mm
+37' 11¾" * 7' 5¾" * 8' 33/8" ft
+Max. stow height (to load line):2,425 / 7' 11½" ft
+Door openings (W x H): 2,276 x 2,535 mm
+7' 55/8" * 8' 3¾"
+Max. Gross Weight: 34,000 kg / 74957 lbs
+Tare Weight: 4,300 kg / 9,480 lbs
+Max. Payload Weight: 29,700 kg / 65,477 lbs
+Capacity: 66.7 m3 / 2,356 ft3
+</pre></div>
+</div>
+</section>
+<section id="controlled-atmosphere-technology-extra-fresh">
+<h3>40’ Controlled atmosphere technology (Extra Fresh)</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Inside Dimensions (L x W x H): 11,590 x 2,290 x 2,540 mm
+38' ¼" * 7' 61/8" * 8' 4" ft
+Max. stow height (to load line):2,420 / 7' 11 1/4" ft
+Door openings (W x H): 2,276 x 2,535 mm
+7' 55/8" * 8' 3¾"
+Max. Gross Weight: 34,000 kg / 74956 lbs
+Tare Weight: 4,570 kg / 10,075 lbs
+Max. Payload Weight: 29,200 kg / 64,374 lbs
+Capacity: 67.4 m3 / 2,380 ft3
+</pre></div>
+</div>
+</section>
+<section id="id9">
+<h3>40’ Refrigerated Container Non-Foodstuff</h3>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>Inside Dimensions (L x W x H): 11,580 x 2,290 x 2,543 mm
+37'117/8" * 7' 61/8" * 8' 41/8" ft
+Max. stow height (to load line):2,423 / 7' 113/8" ft
+Door openings (W x H): 2,294 x 2,550 mm
+7' 55/8" * 8' 3¾"
+Max. Gross Weight: 34,000 kg / 74957 lbs
+Tare Weight: 4,550 kg / 10,031 lbs
+Max. Payload Weight: 29,450 kg / 64,925 lbs
+Capacity: 67.4 m3 / 2,380 ft3
+</pre></div>
+</div>
+</section>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+<footer class="fs-footer">
+  <div class="fs-footer-container">
+    <div class="row">
+
+      <!-- Information -->
+      <div class="col-md-2 col-12">
+        <h3 class="text-subheading">Information</h3>
+        <ul class="text-list">
+          <li><a href="shipping/china-to-usa.html">China to USA</a></li>
+          <li><a href="shipping/china-to-usa-customs.html">China to USA Customs</a></li>
+          <li><a href="shipping/china-to-canada.html">China to Canada</a></li>
+          <li><a href="shipping/china-to-europe.html">China to Europe</a></li>
+          <li><a href="shipping/southeast-asia-to-usa.html">Southeast Asia to USA</a></li>
+          <li><a href="guides/index.html">Guides</a></li>
+          <li><a href="news/index.html">News</a></li>
+          <li><a href="services/index.html">Our Services</a></li>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="contact.html">Contact US</a></li>
+        </ul>
+      </div>
+
+      <!-- Business Solutions -->
+      <div class="col-md-3 col-12">
+        <h3 class="text-subheading">服务范围</h3>
+        <ul class="text-list">
+          <li><a href="services/ocean-freight.html">海运</a></li>
+          <li><a href="services/air-freight.html">空运</a></li>
+          <li><a href="services/rail-freight.html">铁路运输</a></li>
+          <li><a href="services/customs-clearance.html">拖车报关</a></li>
+          <li><a href="services/warehousing.html">仓储配送</a></li>
+          <li><a href="services/projects-logistics.html">项目物流</a></li>
+          <li><a href="services/supply-chain-management.html">供应链管理</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact us -->
+      <div class="col-md-4 col-12">
+        <h3 class="text-subheading">Contact us</h3>
+        <div class="fs-footer-office">
+          <h3 class="text-content-heading">Shanghai Zonevoy Global Logistics Co., Ltd.</h3>
+          <div class="fs-footer-contact">
+            <div><i class="ic-phone"></i> +86-21-3809-6438</div>
+            <div><a href="mailto:info@freightsteve.com"><i class="ic-email"></i> info@freightsteve.com</a></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Follow us -->
+      <div class="col-md-3 col-12">
+        <h3 class="text-subheading">Follow us</h3>
+        <div class="fs-footer-social">
+          <a target="_blank" href="https://www.facebook.com/freightsteve" rel="nofollow"><img src="https://css.fomille.site/social/facebook.svg" alt="facebook"></a>
+          <a target="_blank" href="https://twitter.com/Melissa21969914"><img src="https://css.fomille.site/social/twitter.svg" alt="twitter"></a>
+          <a target="_blank" href="https://www.youtube.com/channel/UCqfSTMGeW7-x86xtIwIAlsA"><img src="https://css.fomille.site/social/youtube.svg" alt="youtube"></a>
+          <a target="_blank" href="https://www.linkedin.com/company/freightsteve" rel="nofollow"><img src="https://css.fomille.site/social/linkedin.svg" alt="linkedin"></a>
+        </div>
+        <div class="MV3iA3-code text-list" data-social="code">
+            <img class="social-it" src="_static/wx.webp"> 
+        </div>
+      </div>
+
+    </div>
+  </div>
+</footer>
+
+<div class="fs-copyright">
+  <div class="fs-copyright-inner">
+    <span class="fs-copyright-text">©Copyright 2022-2027, All Rights Reserved, FreightSteve </span>
+    <span class="fs-copyright-sep">|</span>
+    <a href="terms-of-use.html">Terms of Use</a>
+    <span class="fs-copyright-sep">|</span>
+    <a href="privacy-policy.html">Privacy Policy</a>
+  </div>
+</div>
+
+
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">集装箱规格</a><ul>
+<li><a class="reference internal" href="#general-purpose-container">GENERAL PURPOSE CONTAINER</a><ul>
+<li><a class="reference internal" href="#steel-cargo-container-8-6-high">20’ Steel Cargo Container / 8’ 6” high</a></li>
+<li><a class="reference internal" href="#id2">40’ Steel Cargo Container / 8’ 6” high</a></li>
+<li><a class="reference internal" href="#high-cube-cargo-container-9-6-high">40’ High Cube Cargo Container / 9’ 6” high</a></li>
+<li><a class="reference internal" href="#id3">45’ High Cube Cargo Container / 9’ 6” high</a><ul>
+<li><a class="reference internal" href="#hardtop-container">HARDTOP CONTAINER</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#hardtop-cargo-container-8-6-high">20’ Hardtop Cargo Container / 8’ 6” high</a></li>
+<li><a class="reference internal" href="#id4">40’ Hardtop Cargo Container / 8’ 6” high</a></li>
+<li><a class="reference internal" href="#hc-hardtop-cargo-container-9-6-high">40’ HC Hardtop Cargo Container / 9’ 6” high</a><ul>
+<li><a class="reference internal" href="#open-top-container">OPEN TOP CONTAINER</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#open-top-container-8-6-high">20’ Open top Container / 8’ 6” high</a></li>
+<li><a class="reference internal" href="#id5">40’ Open top Container / 8’ 6” high</a></li>
+<li><a class="reference internal" href="#hc-open-top-container-9-6-high">40’ HC Open top Container / 9’ 6” high</a><ul>
+<li><a class="reference internal" href="#flatrack">FLATRACK</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#flat-rack-8-6-high">20’ Flat rack / 8’ 6” high</a></li>
+<li><a class="reference internal" href="#flat-rack-9-6-high">40’ Flat rack / 9’ 6” high</a><ul>
+<li><a class="reference internal" href="#platform-collapsed-flatrack">PLATFORM (COLLAPSED FLATRACK)</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#flat-platform-with-flush-folding-end-walls-and-softwood-floor">20’ Flat/Platform with flush folding end walls and softwood floor</a></li>
+<li><a class="reference internal" href="#id6">40’ Flat/Platform with flush folding end walls and softwood floor</a><ul>
+<li><a class="reference internal" href="#refrigerated-container">REFRIGERATED CONTAINER</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#id7">20’ Refrigerated Container</a></li>
+<li><a class="reference internal" href="#refrigerated-container-non-foodstuff">20’ Refrigerated Container Non-Foodstuff</a></li>
+<li><a class="reference internal" href="#id8">40’ Refrigerated Container</a></li>
+<li><a class="reference internal" href="#controlled-atmosphere-technology-extra-fresh">40’ Controlled atmosphere technology (Extra Fresh)</a></li>
+<li><a class="reference internal" href="#id9">40’ Refrigerated Container Non-Foodstuff</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div>
+<script src="_static/documentation_options.js?v=2882ecd3"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="_static/scripts/furo.js?v=46bd48cc"></script>
+    </body>
+</html>
