@@ -335,7 +335,7 @@ article[role="main"] p {
     margin: 0;
     padding: 8px 0;
     z-index: 999;
-    overflow: hidden;
+    overflow: visible;
 }
 .fs-header .nav-item:hover > .dropdown-menu { display: block; }
 
@@ -352,23 +352,60 @@ article[role="main"] p {
     color: #1967d2;
 }
 
-/* 二级下拉 */
+/* 一级菜单里的 li 相对定位，作为二级菜单的参照 */
+.fs-header .dropdown-menu > li {
+    position: relative;
+}
+
+/* 二级菜单：向右展开 */
 .fs-header .dropdown-menu .dropdown-menu {
+    min-width: 280px;
+    width: max-content;
+    display: none;
+    position: absolute;
     top: 0;
     left: 100%;
+    min-width: 200px;
+    background: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, .12);
+    list-style: none;
+    margin: 0;
+    padding: 8px 0;
+    z-index: 1000;
+    overflow: visible;
 }
+/* 二级菜单项不换行 */
+.fs-header .dropdown-menu .dropdown-menu .dropdown-item {
+    white-space: nowrap;
+    padding-right: 24px;
+}
+
+/* 悬停二级父项时显示 */
+.fs-header .dropdown-menu .dropdown:hover > .dropdown-menu {
+    display: block;
+}
+
+.fs-header .dropdown-menu .dropdown-toggle {
+    position: relative;
+    padding-right: 32px;
+}
+
 .fs-header .dropdown-menu .dropdown-toggle::after {
     content: "";
     display: inline-block;
+    position: absolute;
+    right: 14px;
+    top: 50%;
     width: 6px;
     height: 6px;
-    margin-left: 6px;
-    border-right: 1.5px solid #333;
-    border-bottom: 1.5px solid #333;
-    transform: rotate(-45deg);
+    margin: 0;
+    border: none;
+    border-right: 1.5px solid currentColor;
+    border-bottom: 1.5px solid currentColor;
+    transform: translateY(-50%) rotate(-45deg);
     transition: transform .2s ease;
-    vertical-align: middle;
-    float: right;
 }
 
 /* 隐藏主题切换按钮 */
